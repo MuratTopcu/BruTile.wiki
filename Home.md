@@ -1,1 +1,1 @@
-Welcome to the BruTile wiki!
+Welcome to the BruTile 
